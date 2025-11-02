@@ -1,0 +1,16 @@
+2025-11-01 10:27:16.564 +05 [10179] LOG:  starting PostgreSQL 14.19 (Homebrew) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 16.0.0 (clang-1600.0.26.6), 64-bit
+2025-11-01 10:27:16.566 +05 [10179] LOG:  could not bind IPv6 address "::1": Address already in use
+2025-11-01 10:27:16.566 +05 [10179] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2025-11-01 10:27:16.566 +05 [10179] LOG:  could not bind IPv4 address "127.0.0.1": Address already in use
+2025-11-01 10:27:16.566 +05 [10179] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2025-11-01 10:27:16.566 +05 [10179] WARNING:  could not create listen socket for "localhost"
+2025-11-01 10:27:16.566 +05 [10179] FATAL:  could not create any TCP/IP sockets
+2025-11-01 10:27:16.566 +05 [10179] LOG:  database system is shut down
+2025-11-01 10:28:44.839 +05 [10587] LOG:  starting PostgreSQL 14.19 (Homebrew) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 16.0.0 (clang-1600.0.26.6), 64-bit
+2025-11-01 10:28:44.841 +05 [10587] LOG:  could not bind IPv6 address "::1": Address already in use
+2025-11-01 10:28:44.841 +05 [10587] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2025-11-01 10:28:44.841 +05 [10587] LOG:  could not bind IPv4 address "127.0.0.1": Address already in use
+2025-11-01 10:28:44.841 +05 [10587] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2025-11-01 10:28:44.841 +05 [10587] WARNING:  could not create listen socket for "localhost"
+2025-11-01 10:28:44.841 +05 [10587] FATAL:  could not create any TCP/IP sockets
+2025-11-01 10:28:44.841 +05 [10587] LOG:  database system is shut down
